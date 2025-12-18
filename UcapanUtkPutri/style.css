@@ -1,0 +1,15 @@
+.music-btn {
+  background: rgba(0,0,0,0.5);
+  border: 2px solid cyan;
+  color: white;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 0 15px cyan;
+}
+
+.music-btn.on {
+  box-shadow: 0 0 25px #00ffcc;
+}
